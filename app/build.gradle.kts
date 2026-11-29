@@ -3,18 +3,23 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
+val compileSdkVersion = project.findProperty("compileSdk").toString().toInt()
+val compileSdkMinorVersion = project.findProperty("compileSdkMinor").toString().toInt()
+val targetSdkVersion = project.findProperty("targetSdk").toString().toInt()
+val minSdkVersion = project.findProperty("minSdk").toString().toInt()
+
 android {
     namespace = "dev.zwander.lazyspannedgrid.example"
     compileSdk {
-        version = release(37) {
-            minorApiLevel = 0
+        version = release(compileSdkVersion) {
+            minorApiLevel = compileSdkMinorVersion
         }
     }
 
     defaultConfig {
         applicationId = "dev.zwander.lazyspannedgrid.example"
-        minSdk = 24
-        targetSdk = 36
+        minSdk = minSdkVersion
+        targetSdk = targetSdkVersion
         versionCode = 1
         versionName = "1.0"
 

@@ -4,16 +4,20 @@ plugins {
     alias(libs.plugins.maven.publish)
 }
 
+val compileSdkVersionCode = project.findProperty("compileSdk").toString().toInt()
+val compileSdkMinorVersion = project.findProperty("compileSdkMinor").toString().toInt()
+val minSdkVersion = project.findProperty("minSdk").toString().toInt()
+
 android {
     namespace = "dev.zwander.lazyspannedgrid.reorderable"
     compileSdk {
-        version = release(37) {
-            minorApiLevel = 0
+        version = release(compileSdkVersionCode) {
+            minorApiLevel = compileSdkMinorVersion
         }
     }
 
     defaultConfig {
-        minSdk = 24
+        minSdk = minSdkVersion
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")

@@ -13,19 +13,16 @@
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="LazySpannedGridMixedSpansPreview">
+      <SelectionState runConfigName="main">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-08-30T01:52:58.475860Z">
+        <DropdownSelection timestamp="2026-11-29T15:39:07.838341Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=/Users/zachary/.android/avd/Pixel_9_36.1.avd" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=/Users/zachary/.android/avd/API_37.2.avd" />
             </handle>
           </Target>
         </DropdownSelection>
         <DialogSelection />
-      </SelectionState>
-      <SelectionState runConfigName="LazySpannedGridMixedSpansCalvinPreview">
-        <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
     </selectionStates>
   </component>
