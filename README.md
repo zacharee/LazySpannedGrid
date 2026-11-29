@@ -21,4 +21,3 @@ Both `LazyVerticalSpannedGrid` and `LazyHorizontalSpannedGrid` are available. Th
 ## Notes
 
 * This library heavily relied on Claude to create the layout logic. The actual functionality has been tested, and many bugs have been fixed, but there will definitely be things I missed.
-* Currently this library relies on the Compose alpha BOM to make use of APIs that were only added recently. This will eventually change once those APIs are released into stable.
